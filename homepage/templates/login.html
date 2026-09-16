@@ -22,9 +22,9 @@
 
 </head>
 
-<body>
+<body class="auth-page">
 
-<div class="align-middle" style="color: #607d8b; font-style: bold; font-size: 3rem;">Inventory Management System</div>
+<div class="auth-brand align-middle">Inventory Management System</div>
 <!-- <div class="align-middle" style="color: #494949;">An Inventory Management System</div> -->
 <br><!-- Log on to arul for more projects -->
 
@@ -41,11 +41,11 @@
         
         {% else %}
 
-            <div class="content-section">
+            <div class="content-section auth-card">
                 <form method="POST">
                     {% csrf_token %}
                     <fieldset class="form-group">
-                        <div class="align-middle" style="color:#494949;"><legend class="border-bottom mb-4">Please login to continue...</legend></div>
+                        <div class="align-middle"><legend class="border-bottom mb-4">Please login to continue...</legend></div>
                         {{ form|crispy }}
                     </fieldset>
                     <div class="form-group">

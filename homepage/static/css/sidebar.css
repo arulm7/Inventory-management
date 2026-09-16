@@ -19,8 +19,12 @@
   left: 0;
   height: 100vh;
   z-index: 999;
-  background: #4e6570;
+  background: rgba(16, 42, 67, 0.72);
   color: #fff;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 12px 0 35px rgba(5, 22, 38, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   transition: all 0.3s;
 }
 
@@ -30,12 +34,13 @@
 
 .sidebar-header {
   padding: 20px;
-  background: #607d8b;
+  background: rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .sidebar-components {
   padding: 20px 0;
-  border-bottom: 1px solid #607d8b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .sidebar-paragraph {
@@ -62,14 +67,14 @@ a.right-arrow[data-toggle="collapse"] {
 }
 
 .sidebar-button:hover {
-  color: #607d8b;
-  background: #fff;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .sidebar-subitem {
   font-size: 0.9em !important;
   padding-left: 30px !important;
-  background: #3c515a;
+  background: rgba(0, 0, 0, 0.14);
 }
 
 ul.CTAs {

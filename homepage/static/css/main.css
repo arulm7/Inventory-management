@@ -25,7 +25,53 @@
 body,
 html {
   height: 100%;
-  /* background-color: #000000; */
+  background: #102a43;
+}
+
+body {
+  color: #edf6f9;
+  font-family: "Avenir Next", "Trebuchet MS", sans-serif;
+  background-image: radial-gradient(circle at 12% 12%, rgba(79, 209, 197, 0.22), transparent 30%), radial-gradient(circle at 88% 82%, rgba(255, 183, 77, 0.16), transparent 28%), linear-gradient(135deg, #102a43 0%, #243b53 52%, #486581 100%);
+  background-attachment: fixed;
+}
+
+.auth-page {
+  min-height: 100vh;
+  padding: 7vh 20px;
+}
+
+.auth-brand {
+  color: #f5fbff;
+  font-family: Audiowide, sans-serif;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  letter-spacing: 0.04em;
+  text-shadow: 0 8px 30px rgba(5, 22, 38, 0.3);
+}
+
+.auth-card {
+  max-width: 620px;
+  margin: 1.5rem auto;
+  padding: 2.25rem;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+input,
+select,
+textarea,
+.form-control {
+  color: #f5fbff;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(125, 226, 219, 0.9);
+  box-shadow: 0 0 0 0.2rem rgba(79, 209, 197, 0.2);
 }
 
 .form-group {
@@ -147,6 +193,62 @@ h6 {
   color: #ffffff;
 }
 
+#content h1,
+#content h2,
+#content h3,
+#content h4,
+#content h5,
+#content h6,
+#content [style*="color:"] {
+  color: #f5fbff !important;
+}
+
+#content .container {
+  padding-top: 1rem;
+}
+
+#content table,
+#content .table {
+  color: #edf6f9;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+#content th,
+#content td {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+#content .form-group,
+#content label,
+#content p,
+#content li,
+.auth-card label {
+  color: #edf6f9;
+}
+
+.btn,
+.ghost-button,
+.ghost-blue,
+.ghost-green,
+.ghost-pink,
+.ghost-red {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 8px 20px rgba(5, 22, 38, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover,
+.ghost-button:hover,
+.ghost-blue:hover,
+.ghost-green:hover,
+.ghost-pink:hover,
+.ghost-red:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(5, 22, 38, 0.25);
+}
+
 ul {
   margin: 0;
 }
@@ -209,13 +311,15 @@ ul {
 }
 
 .content-section {
-  background: transparent;
-  box-shadow: 0 4px 10px #4e6570;
-  color: rgb(36, 36, 36);
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 18px 45px rgba(5, 22, 38, 0.2);
+  color: #edf6f9;
   padding: 10px 20px;
-  border: 1px solid #dddddd;
-  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
   margin-bottom: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 
 .article-title {
@@ -281,8 +385,8 @@ html { width: 100%; height:100%; overflow:hidden; }
 }
 
 .textinput {
-  background-color: #ffffff;
-  color: black;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
 
 .textinput:disabled {
@@ -296,18 +400,18 @@ html { width: 100%; height:100%; overflow:hidden; }
 }
 
 .emailinput {
-  background-color: #ffffff;
-  color: black;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
 
 .emailinput.focus {
-  background-color: #ffffff;
-  color: black;
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
 }
 
 .textinput:focus {
-  background-color: #ffffff;
-  color: black;
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
 }
 
 .ghost-button {
